@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Karthik Pidugu — Software Engineer</title>
+<meta name="description" content="Portfolio of Krishna Karthik Pidugu — CSE undergraduate at ANITS. Full-stack, AI/NLP engineer: React, Node.js, Python, PostgreSQL/PostGIS.">
+<meta name="author" content="Krishna Karthik Pidugu">
+<meta property="og:title" content="Krishna Karthik Pidugu — Software Engineer">
+<meta property="og:description" content="Full-stack & AI/NLP engineer. 1,200+ automated tests across shipped systems. 150+ DSA problems solved.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand">KP<span class="brand-path">://portfolio</span></a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#about">about</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#education">education</a>
+      <a href="#contact">contact</a>
+    </nav>
+    <div class="status-chip" title="Open to internships and new opportunities">
+      <span class="dot dot-good pulse"></span>
+      <span>available for opportunities</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">≡</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-left">
+      <p class="eyebrow">// computer science &amp; engineering undergraduate — ANITS, Visakhapatnam</p>
+      <h1>Krishna Karthik<br>Pidugu</h1>
+      <p class="hero-summary">
+        I build production-quality, full-stack software end-to-end — backend schema design and REST
+        endpoints through to frontend UI — and validate it with rigorous automated test suites
+        (1,200+ tests across two shipped systems). Currently developing a PostGIS-backed maritime GIS
+        platform for live vessel tracking and geofencing.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:krishnakarthikpidugu@gmail.com">email me</a>
+        <a class="btn btn-ghost" href="krishnakarthikpidugu-resume.pdf" target="_blank" rel="noopener">résumé.pdf</a>
+        <a class="btn btn-ghost" href="https://github.com/krishnakarthik2006" target="_blank" rel="noopener">github</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/krishnakarthikpidugu" target="_blank" rel="noopener">linkedin</a>
+      </div>
+      <p class="hero-meta">Visakhapatnam, AP, India · +91 90142 24952 · krishnakarthikpidugu@gmail.com</p>
+    </div>
+
+    <div class="hero-right">
+      <div class="panel status-panel">
+        <div class="panel-header">
+          <span class="panel-title">profile.cfg</span>
+          <span class="dot dot-good pulse"></span>
+        </div>
+        <ul class="metric-list">
+          <li><span class="metric-label">degree</span><span class="metric-value">B.Tech CSE</span></li>
+          <li><span class="metric-label">graduation</span><span class="metric-value">May 2028</span></li>
+          <li><span class="metric-label">cgpa</span><span class="metric-value">8.60 / 10</span></li>
+          <li><span class="metric-label">dsa_problems_solved</span><span class="metric-value">150+</span></li>
+          <li><span class="metric-label">automated_tests_written</span><span class="metric-value">1,200+</span></li>
+          <li><span class="metric-label">primary_stack</span><span class="metric-value">React · Node · Python</span></li>
+          <li><span class="metric-label">focus</span><span class="metric-value">Full-stack · AI/NLP · GIS</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="Highlights">
+    <div class="stats-inner">
+      <div class="stat"><b>8.60</b><span>CGPA / 10</span></div>
+      <div class="stat"><b>150+</b><span>DSA problems solved</span></div>
+      <div class="stat"><b>1,200+</b><span>automated tests shipped</span></div>
+      <div class="stat"><b>4</b><span>full-stack projects</span></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <p class="eyebrow">// shipped &amp; in-flight systems</p>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="services">
+
+      <article class="service-card">
+        <div class="service-head">
+          <h3>AI Chatbot</h3>
+          <span class="pill pill-good"><span class="dot dot-good"></span>operational</span>
+        </div>
+        <p class="service-stack">Flask · Socket.IO · React (Vite) · FastAPI · Ollama · ChromaDB · JWT</p>
+        <ul class="service-metrics">
+          <li><b>66</b><span>pytest suite</span></li>
+          <li><b>3</b><span>response modes</span></li>
+          <li><b>100%</b><span>local inference</span></li>
+          <li><b>HS256</b><span>JWT + revocation</span></li>
+        </ul>
+        <ul class="service-desc">
+          <li>Privacy-first, full-stack chatbot running entirely on local Ollama models by default, powered by a custom TF-IDF + logistic-regression intent classifier.</li>
+          <li>Decoupled FastAPI backend for Retrieval-Augmented Generation on ChromaDB — hybrid semantic + BM25 retrieval, query rewriting, optional cross-encoder re-ranker.</li>
+          <li>HS256 JWT auth with JTI-based token revocation and an admin analytics dashboard, hardened through iterative peer code reviews.</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <h3>Real-Time Chat Application</h3>
+          <span class="pill pill-good"><span class="dot dot-good"></span>operational</span>
+        </div>
+        <p class="service-stack">React · Node.js · Express · Socket.io · MongoDB · JWT</p>
+        <ul class="service-metrics">
+          <li><b>500+</b><span>daily active users</span></li>
+          <li><b>-30%</b><span>message latency</span></li>
+          <li><b>1,220+</b><span>automated tests</span></li>
+          <li><b>full</b><span>feature set</span></li>
+        </ul>
+        <ul class="service-desc">
+          <li>Production messaging platform serving 500+ daily active users, cutting message latency 30% via optimized Socket.io event handling and MongoDB query design.</li>
+          <li>Direct/group chats, admin controls, read receipts, polls, voice messages, and file/GIF sharing.</li>
+          <li>1,220+ test suite spanning authentication, live messaging, backend endpoints, and UI — database layer to deployment configuration.</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <h3>Fake News Detection System</h3>
+          <span class="pill pill-good"><span class="dot dot-good"></span>operational</span>
+        </div>
+        <p class="service-stack">Python · scikit-learn · Flask · Google Fact Check API · Wikipedia/Wikidata</p>
+        <ul class="service-metrics">
+          <li><b>5</b><span>classifiers benchmarked</span></li>
+          <li><b>2</b><span>contradiction checks</span></li>
+          <li><b>LIAR</b><span>dataset</span></li>
+          <li><b>GridSearchCV</b><span>model selection</span></li>
+        </ul>
+        <ul class="service-desc">
+          <li>Hybrid fact-verification pipeline cross-referencing claims against the Google Fact Check Tools API and Wikipedia/Wikidata with semantic and temporal contradiction checks.</li>
+          <li>Claim-splitting and article-URL analysis decompose a single input into verifiable claims, surfacing year mismatches and conflicting figures.</li>
+          <li>Benchmarked Naive Bayes, Logistic Regression, Linear SVM, SGD and Random Forest on the LIAR dataset; selected the top performer via GridSearchCV.</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <h3>AI-Enabled Maritime GIS</h3>
+          <span class="pill pill-wip"><span class="dot dot-wip"></span>in development</span>
+        </div>
+        <p class="service-stack">React · Node.js · Express · Socket.IO · PostgreSQL · PostGIS · Leaflet</p>
+        <ul class="service-metrics">
+          <li><b>16</b><span>table PostGIS schema</span></li>
+          <li><b>GIST</b><span>spatial indexes</span></li>
+          <li><b>live</b><span>map updates</span></li>
+          <li><b>Agile</b><span>/ Scrum delivery</span></li>
+        </ul>
+        <ul class="service-desc">
+          <li>Leading end-to-end development of a full-stack platform for live vessel tracking, port monitoring, route management, and geofenced alerting with cross-functional stakeholders.</li>
+          <li>16-table PostgreSQL schema with PostGIS GIST spatial indexes across vessels, routes, geofences, and incidents for high-performance geospatial queries.</li>
+          <li>JWT-authenticated REST endpoints with Socket.IO-driven live map updates; owning architecture decisions end to end.</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <p class="eyebrow">// environment config</p>
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="config-grid">
+      <div class="config-block">
+        <h4>PROGRAMMING_LANGUAGES</h4>
+        <div class="tags">
+          <span>Java</span><span>Python</span><span>C++</span><span>C</span><span>JavaScript</span>
+        </div>
+      </div>
+      <div class="config-block">
+        <h4>WEB_DEVELOPMENT</h4>
+        <div class="tags">
+          <span>React.js</span><span>Node.js</span><span>Express.js</span><span>Socket.io</span>
+          <span>Flask</span><span>REST APIs</span><span>JWT Authentication</span><span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+      <div class="config-block">
+        <h4>DATABASES</h4>
+        <div class="tags">
+          <span>MySQL</span><span>MongoDB</span><span>PostgreSQL</span><span>PostGIS</span>
+        </div>
+      </div>
+      <div class="config-block">
+        <h4>AI_ML_NLP</h4>
+        <div class="tags">
+          <span>NLTK</span><span>Scikit-learn</span><span>TF-IDF</span><span>Logistic Regression</span><span>ChromaDB (RAG)</span>
+        </div>
+      </div>
+      <div class="config-block">
+        <h4>TOOLS_AND_PRACTICES</h4>
+        <div class="tags">
+          <span>Git</span><span>SDLC</span><span>Agile / Scrum</span><span>Selenium</span><span>Debugging</span><span>Weka</span>
+        </div>
+      </div>
+      <div class="config-block">
+        <h4>PROBLEM_SOLVING</h4>
+        <div class="tags">
+          <span>150+ DSA problems</span><span>LeetCode</span><span>HackerRank</span><span>Data Structures &amp; Algorithms</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & CERTIFICATIONS -->
+  <section id="education" class="section">
+    <p class="eyebrow">// changelog</p>
+    <h2 class="section-title">Education &amp; Certifications</h2>
+
+    <div class="log">
+      <div class="log-entry">
+        <span class="log-tag log-tag-major">DEGREE</span>
+        <div class="log-body">
+          <h4>B.Tech, Computer Science and Engineering — ANITS</h4>
+          <p>Anil Neerukonda Institute of Technology and Sciences, Visakhapatnam · Expected May 2028 · CGPA 8.60/10</p>
+          <p class="log-muted">Coursework: Operating Systems · Computer Networks · Data Structures &amp; Algorithms · Object-Oriented Programming · Database Management Systems</p>
+        </div>
+      </div>
+      <div class="log-entry">
+        <span class="log-tag">CERT</span>
+        <div class="log-body">
+          <h4>Full Stack Generative and Agentic AI with Python</h4>
+          <p class="log-muted">Udemy</p>
+        </div>
+      </div>
+      <div class="log-entry">
+        <span class="log-tag">CERT</span>
+        <div class="log-body">
+          <h4>Introduction to Quantum Computing</h4>
+          <p class="log-muted">IIT Madras NPTEL · Jan–Mar 2026</p>
+        </div>
+      </div>
+      <div class="log-entry">
+        <span class="log-tag">CERT</span>
+        <div class="log-body">
+          <h4>The Joy of Computing with Python</h4>
+          <p class="log-muted">IIT Madras NPTEL · Jul–Oct 2025</p>
+        </div>
+      </div>
+      <div class="log-entry">
+        <span class="log-tag">CERT</span>
+        <div class="log-body">
+          <h4>AI Skills Passport</h4>
+          <p class="log-muted">EY and Microsoft</p>
+        </div>
+      </div>
+      <div class="log-entry">
+        <span class="log-tag">CERT</span>
+        <div class="log-body">
+          <h4>AI for Sustainability</h4>
+          <p class="log-muted">IBM SkillsBuild</p>
+        </div>
+      </div>
+      <div class="log-entry">
+        <span class="log-tag">CERT</span>
+        <div class="log-body">
+          <h4>Master the C Programming</h4>
+          <p class="log-muted">Udemy</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <p class="eyebrow">// reach out</p>
+    <h2 class="section-title">Let's build something reliable</h2>
+    <p class="hero-summary">
+      Open to internships and collaborative projects in full-stack development, AI/ML, and NLP.
+      Agile/Scrum experienced, comfortable owning features end to end and acting on peer code review feedback.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:krishnakarthikpidugu@gmail.com">krishnakarthikpidugu@gmail.com</a>
+      <a class="btn btn-ghost" href="tel:+919014224952">+91 90142 24952</a>
+      <a class="btn btn-ghost" href="https://github.com/krishnakarthik2006" target="_blank" rel="noopener">github</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/krishnakarthikpidugu" target="_blank" rel="noopener">linkedin</a>
+      <a class="btn btn-ghost" href="https://leetcode.com/u/krishnakarthikpidugu" target="_blank" rel="noopener">leetcode</a>
+      <a class="btn btn-ghost" href="https://hackerrank.com/profile/krishnakarthik04" target="_blank" rel="noopener">hackerrank</a>
+    </div>
+    <p class="hero-meta">krishnakarthikpidugu.24.cse@anits.edu.in</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Krishna Karthik Pidugu · Built with plain HTML, CSS &amp; JS</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
