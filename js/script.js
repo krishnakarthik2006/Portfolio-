@@ -1,62 +1,53 @@
-// Mobile nav toggle
-const nav = document.getElementById('nav');
-const navToggle = document.getElementById('navToggle');
+const nav = document.querySelector("#nav");
+const menuButton = document.querySelector("#navToggle");
+const navLinks = [...document.querySelectorAll(".nav a")];
 
-if (nav && navToggle) {
-  navToggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', String(open));
-  });
-
-  // Close the menu after choosing a link
-  nav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    });
-  });
+function closeMenu() {
+  nav.classList.remove("open");
+  menuButton.setAttribute("aria-expanded", "false");
+  menuButton.setAttribute("aria-label", "Open navigation menu");
 }
 
-// Highlight the active nav link based on scroll position
-const navLinks = document.querySelectorAll('.nav a');
-
-const setActive = (id) => {
-  navLinks.forEach(link => {
-    link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+if (nav && menuButton) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
   });
-};
 
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && entry.target.id) {
-        setActive(entry.target.id);
-      }
-    });
-  }, { rootMargin: '-40% 0px -50% 0px' });
-
-  document.querySelectorAll('main .section[id], .hero[id]').forEach(section => observer.observe(section));
+  navLinks.forEach((link) => link.addEventListener("click", closeMenu));
 }
 
-// Gentle reveal-on-scroll for cards, config blocks and log entries
-const revealTargets = document.querySelectorAll('.service-card, .config-block, .log-entry, .stat');
+const sections = [...document.querySelectorAll("main section[id]")];
 
-if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  revealTargets.forEach(el => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(12px)';
-    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-  });
+if ("IntersectionObserver" in window) {
+  const activeSectionObserver = new IntersectionObserver(
+    (entries) => {
+      const visibleSection = entries.find((entry) => entry.isIntersecting);
+      if (!visibleSection) return;
 
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = '1';
-        entry.target.style.transform = 'translateY(0)';
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + visibleSection.target.id);
+      });
+    },
+    { rootMargin: "-35% 0px -55% 0px", threshold: 0 }
+  );
+
+  sections.forEach((section) => activeSectionObserver.observe(section));
+
+  const revealItems = document.querySelectorAll(".project-card, .skill-group, .timeline-item, .highlights div");
+  revealItems.forEach((item) => item.classList.add("reveal"));
+
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
         revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
+      });
+    },
+    { threshold: 0.12 }
+  );
 
-  revealTargets.forEach(el => revealObserver.observe(el));
+  revealItems.forEach((item) => revealObserver.observe(item));
 }
