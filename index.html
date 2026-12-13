@@ -6,7 +6,7 @@
   <meta name="description" content="Portfolio of Krishna Karthik Pidugu, a Computer Science and Engineering student who builds reliable full-stack applications and real-time systems.">
   <meta name="author" content="Krishna Karthik Pidugu">
   <meta property="og:title" content="Krishna Karthik Pidugu">
-  <meta property="og:description" content="A portfolio of full-stack, real-time, and geospatial software by Krishna Karthik Pidugu.">
+  <meta property="og:description" content="A portfolio of full-stack, real-time, and AI/ML software by Krishna Karthik Pidugu.">
   <meta property="og:type" content="website">
   <title>Krishna Karthik Pidugu</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,21 +31,21 @@
       <div class="hero-copy">
         <p class="kicker">CSE student at ANITS · Visakhapatnam, India</p>
         <h1>I like turning <em>complex ideas</em> into working software.</h1>
-        <p class="intro">I am Krishna Karthik, a Computer Science and Engineering student at ANITS. I enjoy working through the whole build process: shaping data models, writing APIs, connecting real-time features, and making sure the result is tested well. Right now, I am especially interested in building dependable full-stack and geospatial software.</p>
+        <p class="intro">I am Krishna Karthik, a Computer Science and Engineering undergraduate at ANITS with hands-on experience in Java, Python, C++, and JavaScript. I build full-stack software end to end—from backend schema design and REST APIs to responsive interfaces—and focus on reliable real-time systems, AI/ML features, and tested, maintainable code.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="mailto:krishnakarthikpidugu@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="krishnakarthikpidugu-resume.pdf" target="_blank" rel="noopener">View résumé</a>
+          <a class="button button-secondary" href="krishnakarthikpidugu-resume.pdf" download="Krishna-Karthik-Pidugu-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
         </div>
         <div class="hero-links" aria-label="Social links">
           <a href="https://github.com/krishnakarthik2006" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://linkedin.com/in/krishnakarthikpidugu" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/krishnakarthikpidugu" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://leetcode.com/u/krishnakarthikpidugu" target="_blank" rel="noopener">LeetCode</a>
         </div>
       </div>
       <aside class="snapshot" aria-label="Quick profile">
         <p class="snapshot-label">At a glance</p>
         <dl>
-          <div><dt>Working on</dt><dd>Building a maritime GIS platform</dd></div>
+          <div><dt>Working on</dt><dd>Full-stack software projects</dd></div>
           <div><dt>Studying</dt><dd>B.Tech, Computer Science</dd></div>
           <div><dt>Graduating</dt><dd>May 2028</dd></div>
           <div><dt>Based in</dt><dd>Visakhapatnam, India</dd></div>
@@ -54,22 +54,28 @@
       </aside>
     </section>
     <section class="highlights" aria-label="Highlights">
-      <div><strong>8.60</strong><span>CGPA / 10</span></div><div><strong>150+</strong><span>DSA problems solved</span></div><div><strong>1,200+</strong><span>automated tests written</span></div><div><strong>4</strong><span>projects built</span></div>
+      <div><strong>8.60</strong><span>CGPA / 10</span></div><div><strong>150+</strong><span>DSA problems solved</span></div><div><strong>1,200+</strong><span>automated tests written</span></div><div><strong>3</strong><span>projects built</span></div>
     </section>
     <section class="section" id="projects">
       <div class="section-heading"><p class="kicker">Selected work</p><h2>Selected projects.</h2><p>These projects reflect the work I enjoy most: designing data models, building real-time features, improving performance, and making products easier to maintain.</p></div>
       <div class="project-grid">
         <article class="project-card project-featured">
-          <div class="project-topline"><span class="project-number">01</span><span class="project-status in-progress">In progress</span></div><h3>AI-Enabled Maritime GIS</h3>
-          <p class="project-summary">I am helping build a live map-based platform that lets teams track vessels, monitor ports, manage routes, and set up geofenced alerts.</p>
-          <ul class="project-points"><li>I designed a 16-table PostgreSQL and PostGIS data model, including GiST indexes to keep spatial queries across vessels, routes, geofences, and incidents fast.</li><li>I am building the JWT-protected APIs and Socket.IO map updates, and working through the architecture decisions with the team.</li></ul>
-          <p class="project-stack">React · Node.js · PostgreSQL · PostGIS · Leaflet</p>
+          <div class="project-topline"><span class="project-number">01</span><span class="project-status">Completed</span></div><h3>AI Chatbot</h3>
+          <p class="project-summary">A privacy-first full-stack chatbot that runs local Ollama models and combines custom intent classification with retrieval-augmented generation.</p>
+          <ul class="project-points"><li>Built a TF-IDF and logistic-regression intent classifier with balanced, precise, and creative response modes.</li><li>Created a FastAPI RAG backend with ChromaDB, hybrid semantic and BM25 retrieval, query rewriting, and optional cross-encoder reranking.</li><li>Added HS256 JWT authentication, JTI token revocation, an admin analytics dashboard, and a 66-test pytest suite.</li></ul>
+          <p class="project-stack">Flask · Socket.IO · React · FastAPI · Ollama · ChromaDB · JWT</p>
         </article>
         <article class="project-card">
           <div class="project-topline"><span class="project-number">02</span><span class="project-status">Completed</span></div><h3>Real-Time Chat Application</h3>
           <p class="project-summary">A messaging app used by 500+ people each day, with direct and group chats, media sharing, read receipts, polls, and moderation controls.</p>
           <ul class="project-points"><li>By tightening the Socket.IO events and MongoDB queries, I helped cut message latency by 30%.</li><li>I wrote and maintained more than 1,220 automated tests for authentication, live messaging, backend endpoints, UI behaviour, and deployment setup.</li></ul>
-          <p class="project-stack">React · Node.js · Express · Socket.IO · MongoDB</p>
+          <p class="project-stack">React · Node.js · Express · Socket.IO · MongoDB · JWT</p>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span class="project-number">03</span><span class="project-status">Completed</span></div><h3>AI-Powered News Analysis</h3>
+          <p class="project-summary">An end-to-end machine learning and NLP application for article authenticity and sentiment analysis in a Streamlit interface.</p>
+          <ul class="project-points"><li>Combined TF-IDF with logistic regression to reach 92.95% accuracy on 1,262 held-out articles without data leakage.</li><li>Fine-tuned DistilBERT for three-class sentiment analysis and added URL scraping, sentence-level sentiment, and interpretable word-contribution charts.</li></ul>
+          <p class="project-stack">Python · Scikit-learn · PyTorch · Hugging Face · DistilBERT · Streamlit · NLTK</p>
         </article>
       </div>
     </section>
@@ -77,10 +83,10 @@
       <div class="section-heading"><p class="kicker">Tools I reach for</p><h2>Tools I have used.</h2></div>
       <div class="skills-grid">
         <div class="skill-group"><h3>Languages</h3><p>Java, Python, JavaScript, C++, C</p></div>
-        <div class="skill-group"><h3>Web development</h3><p>React, Node.js, Express, Flask, Socket.IO, REST APIs, HTML, CSS</p></div>
-        <div class="skill-group"><h3>Data &amp; infrastructure</h3><p>PostgreSQL, PostGIS, MongoDB, MySQL, schema design, indexing</p></div>
-        <div class="skill-group"><h3>Data tools</h3><p>Pandas, NumPy, Streamlit, data processing, reporting, and visualisation</p></div>
-        <div class="skill-group"><h3>How I work</h3><p>Selenium testing, debugging, Weka, Agile/Scrum, SDLC, peer code review</p></div>
+        <div class="skill-group"><h3>Web development</h3><p>React.js, Node.js, Express.js, Flask, FastAPI, Socket.IO, REST APIs, JWT, HTML, CSS</p></div>
+        <div class="skill-group"><h3>Databases</h3><p>MySQL, MongoDB, PostgreSQL</p></div>
+        <div class="skill-group"><h3>AI / ML / NLP</h3><p>NLTK, Scikit-learn, TF-IDF, Logistic Regression, Random Forest, PyTorch, Hugging Face, DistilBERT, Pandas, NumPy, Streamlit</p></div>
+        <div class="skill-group"><h3>Tools &amp; practices</h3><p>Git, SDLC, Agile/Scrum, Selenium, debugging, Weka, peer code review</p></div>
         <div class="skill-group"><h3>Problem solving</h3><p>Data structures, algorithms, LeetCode, HackerRank</p></div>
       </div>
     </section>
@@ -88,16 +94,14 @@
       <div class="section-heading"><p class="kicker">Background</p><h2>What I am learning along the way.</h2></div>
       <div class="timeline">
         <article class="timeline-item"><p class="timeline-date">2024 — 2028</p><div><h3>B.Tech, Computer Science and Engineering</h3><p>Anil Neerukonda Institute of Technology and Sciences, Visakhapatnam</p><p class="muted">CGPA: 8.60/10 · Expected graduation: May 2028 · Coursework: Operating Systems, Computer Networks, DSA, OOP, DBMS</p></div></article>
-        <article class="timeline-item"><p class="timeline-date">2026</p><div><h3>Introduction to Quantum Computing</h3><p class="muted">IIT Madras NPTEL</p></div></article>
-        <article class="timeline-item"><p class="timeline-date">2025</p><div><h3>The Joy of Computing with Python</h3><p class="muted">IIT Madras NPTEL</p></div></article>
-        <article class="timeline-item"><p class="timeline-date">Additional learning</p><div><h3>Selected professional learning</h3><p class="muted">Data Analytics Job Simulation (Deloitte Australia) · AI Skills Passport (EY &amp; Microsoft) · IBM SkillsBuild</p></div></article>
+        <article class="timeline-item"><p class="timeline-date">Certifications</p><div><h3>Professional certifications</h3><p class="muted">Full stack generative and Agentic AI with Python (Udemy) · AI for Sustainability (IBM SkillsBuild) · AI Skills Passport (EY &amp; Microsoft) · Data Analytics Job Simulation (Deloitte Australia)</p></div></article>
       </div>
     </section>
     <section class="contact" id="contact">
       <p class="kicker">Let's talk</p><h2>Let us talk about an internship or project.</h2><p>I am looking for internship opportunities where I can contribute to thoughtful products, learn from experienced teams, and keep improving as an engineer.</p>
       <a class="contact-email" href="mailto:krishnakarthikpidugu@gmail.com">krishnakarthikpidugu@gmail.com <span aria-hidden="true">↗</span></a>
       <a class="contact-email" href="mailto:krishnakarthikpidugu.24.cse@anits.edu.in">krishnakarthikpidugu.24.cse@anits.edu.in <span aria-hidden="true">↗</span></a>
-      <div class="contact-links"><a href="tel:+919014224952">+91 90142 24952</a><a href="https://github.com/krishnakarthik2006" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/krishnakarthikpidugu" target="_blank" rel="noopener">LinkedIn</a><a href="https://hackerrank.com/profile/krishnakarthik04" target="_blank" rel="noopener">HackerRank</a></div>
+      <div class="contact-links"><a href="tel:+919014224952">+91 90142 24952</a><a href="https://github.com/krishnakarthik2006" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/krishnakarthikpidugu" target="_blank" rel="noopener">LinkedIn</a><a href="https://hackerrank.com/profile/krishnakarthik04" target="_blank" rel="noopener">HackerRank</a></div>
     </section>
   </main>
   <footer class="site-footer"><p>© 2026 Krishna Karthik Pidugu</p><p>Built by Krishna Karthik Pidugu</p></footer>
