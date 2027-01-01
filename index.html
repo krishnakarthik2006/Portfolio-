@@ -20,7 +20,7 @@
     <div class="header-inner">
       <a class="brand" href="#about" aria-label="Krishna Karthik Pidugu, home">KP<span>.</span></a>
       <nav class="nav" id="nav" aria-label="Primary navigation">
-        <a href="#about">About</a><a href="#projects">Work</a><a href="#skills">Skills</a><a href="#education">Background</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Work</a><a href="#skills">Skills</a><a href="#education">Background</a><a href="#contact">Contact</a>
       </nav>
       <a class="availability" href="#contact"><span></span>Open to internships</a>
       <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
@@ -34,7 +34,7 @@
         <p class="intro">I am Krishna Karthik, a Computer Science and Engineering student at ANITS, with hands-on experience in Java, Python, C++, and JavaScript. I build full-stack applications spanning backend APIs and databases, real-time systems, generative AI, and machine learning—using tested and maintainable engineering practices.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="mailto:krishnakarthikpidugu@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="krishnakarthikpidugu-resume.pdf" download="Krishna-Karthik-Pidugu-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+          <a class="button button-secondary" href="krishnakarthikpidugu.pdf" download="Krishna-Karthik-Pidugu-Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
         </div>
         <div class="hero-links" aria-label="Social links">
           <a href="https://github.com/krishnakarthik2006" target="_blank" rel="noopener">GitHub</a>
@@ -45,37 +45,49 @@
       <aside class="snapshot" aria-label="Quick profile">
         <p class="snapshot-label">At a glance</p>
         <dl>
-          <div><dt>Focus</dt><dd>Full-stack, AI, and ML projects</dd></div>
+          <div><dt>Focus</dt><dd>Generative AI, ML, and full-stack systems</dd></div>
           <div><dt>Studying</dt><dd>B.Tech, Computer Science</dd></div>
           <div><dt>Graduating</dt><dd>May 2028</dd></div>
-          <div><dt>Based in</dt><dd>Visakhapatnam, India</dd></div>
+          <div><dt>Based in</dt><dd>Visakhapatnam, Andhra Pradesh</dd></div>
         </dl>
         <div class="snapshot-note"><span>01</span><p>I learn best by building, testing, and improving things until they work well for the people using them.</p></div>
       </aside>
     </section>
     <section class="highlights" aria-label="Highlights">
-      <div><strong>8.60</strong><span>CGPA / 10</span></div><div><strong>150+</strong><span>DSA problems solved</span></div><div><strong>1,286+</strong><span>automated tests across projects</span></div><div><strong>3</strong><span>major projects</span></div>
+      <div><strong>8.60</strong><span>CGPA / 10</span></div><div><strong>200+</strong><span>coding problems solved</span></div><div><strong>66</strong><span>automated RAG chatbot tests</span></div><div><strong>3</strong><span>featured projects</span></div>
+    </section>
+    <section class="section experience-section" id="experience">
+      <div class="section-heading"><p class="kicker">Experience</p><h2>Applied ML in practice.</h2></div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <p class="timeline-date">May 2026 — Jun 2026</p>
+          <div><h3>Machine Learning with Python Intern</h3><p>GenZ EducateWing</p><p class="muted">Developed a fake-news detection system using TF-IDF, Logistic Regression, BERT-based classification, and a fine-tuned DistilBERT model in PyTorch.</p></div>
+        </article>
+      </div>
     </section>
     <section class="section" id="projects">
-      <div class="section-heading"><p class="kicker">Selected work</p><h2>Selected projects.</h2><p>These projects reflect the work I enjoy most: designing data models, building real-time features, improving performance, and making products easier to maintain.</p></div>
+      <div class="section-heading"><p class="kicker">Selected work</p><h2>Selected projects.</h2><p>These projects cover privacy-focused generative AI, sports analytics, predictive modeling, and infrastructure optimization.</p></div>
       <div class="project-grid">
         <article class="project-card project-featured">
-          <div class="project-topline"><span class="project-number">01</span><span class="project-status">Completed</span></div><h3>Real-Time Chat Application</h3>
-          <p class="project-summary">A messaging app used by 500+ people each day, with direct and group chats, media sharing, read receipts, polls, and moderation controls.</p>
-          <ul class="project-points"><li>Cut message latency by 30% by optimising Socket.IO event handling and MongoDB queries.</li><li>Built direct and group chats, admin controls, read receipts, polls, voice messages, and file/GIF sharing.</li><li>Maintained a 1,220+ automated test suite across authentication, live messaging, backend endpoints, UI, database, and deployment configuration.</li></ul>
-          <p class="project-stack">React · Node.js · Express · Socket.IO · MongoDB · JWT</p>
-        </article>
-        <article class="project-card">
-          <div class="project-topline"><span class="project-number">02</span><span class="project-status">Completed</span></div><h3>Privacy-First RAG Chatbot</h3>
-          <p class="project-summary">A privacy-first full-stack chatbot that runs entirely on local Ollama models and combines custom intent classification with retrieval-augmented generation.</p>
-          <ul class="project-points"><li>Built a TF-IDF and logistic-regression intent classifier for balanced, precise, and creative response modes.</li><li>Created a FastAPI RAG backend on ChromaDB with hybrid semantic and BM25 retrieval, query rewriting, and an optional cross-encoder re-ranker.</li><li>Implemented HS256 JWT authentication with JTI-based token revocation, an admin analytics dashboard, and a 66-test pytest suite.</li></ul>
+          <div class="project-topline"><span class="project-number">01</span><span class="project-status">Mar 2026 — Apr 2026</span></div><h3>Privacy-First RAG Chatbot</h3>
+          <p class="project-summary">A privacy-first full-stack chatbot running entirely on local Ollama models, with local intent classification and retrieval-augmented generation.</p>
+          <ul class="project-points"><li>Built a TF-IDF and Logistic Regression intent classifier for balanced, precise, and creative response modes.</li><li>Created a decoupled FastAPI RAG backend on ChromaDB with hybrid semantic and BM25 retrieval, query rewriting, and optional cross-encoder reranking.</li><li>Implemented HS256 JWT authentication, JTI-based token revocation, an admin dashboard, and a 66-test pytest suite.</li></ul>
           <p class="project-stack">React · FastAPI · Flask · Socket.IO · Ollama · ChromaDB · Scikit-learn · JWT · pytest</p>
+          <a class="project-link" href="https://github.com/krishnakarthik2006/Privacy-First-RAG-Chatbot-.git" target="_blank" rel="noopener">View GitHub <span aria-hidden="true">↗</span></a>
         </article>
         <article class="project-card">
-          <div class="project-topline"><span class="project-number">03</span><span class="project-status">Completed</span></div><h3>Fake News Detection &amp; Sentiment Analysis System</h3>
-          <p class="project-summary">An end-to-end machine learning and NLP application for article authenticity and sentiment analysis in a Streamlit interface.</p>
-          <ul class="project-points"><li>Trained TF-IDF and logistic regression models with 92.95% accuracy on 1,262 held-out articles using stratified splits and train-only vectorizer fitting.</li><li>Fine-tuned DistilBERT for three-class sentiment analysis with 69.41% test accuracy and added sentence-level sentiment plus interpretable word-contribution charts.</li></ul>
-          <p class="project-stack">Python · Scikit-learn · PyTorch · Hugging Face · DistilBERT · Streamlit · NLTK</p>
+          <div class="project-topline"><span class="project-number">02</span><span class="project-status">Oct 2026</span></div><h3>Sports Intelligence &amp; Predictive Analytics</h3>
+          <p class="project-summary">An interactive cricket and football analytics platform spanning match, team, player, venue, tournament, and predictive analysis.</p>
+          <ul class="project-points"><li>Built a 14-page Streamlit dashboard with an EDA module covering 15 analytical questions and 50+ interactive charts.</li><li>Processed 260K+ IPL and 1.26M-row ODI records, producing 30+ derived features with logged cleaning and validation.</li><li>Compared Logistic Regression and Random Forest models on 1,674 decisive matches; reported 53.1% accuracy and 0.56 ROC-AUC.</li></ul>
+          <p class="project-stack">Python · Streamlit · Pandas · NumPy · Plotly · Scikit-learn</p>
+          <div class="project-links"><a class="project-link" href="https://github.com/krishnakarthik2006/Sports-Intelligence-and-Predictive-Analytics-Platform.git" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><a class="project-link" href="https://sportsintelligenceanalytics.streamlit.app/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span class="project-number">03</span><span class="project-status">Dec 2026</span></div><h3>Autonomous Recovery &amp; Optimization</h3>
+          <p class="project-summary">A full-stack infrastructure resilience platform for power-system network analysis, failure simulation, and resource-constrained recovery planning.</p>
+          <ul class="project-points"><li>Analyzed RTS-GMLC and IEEE case-14 datasets using centrality, bridge detection, minimum cuts, and cascading-failure simulation.</li><li>Built PuLP/CBC integer linear programming plans balancing weighted cost, recovery time, and risk reduction.</li><li>Ran Monte Carlo what-if simulations and developed a React dashboard with FastAPI, MySQL, Docker Compose, and REST APIs.</li></ul>
+          <p class="project-stack">React · FastAPI · NetworkX · PuLP · Scikit-learn · MySQL · Docker</p>
+          <a class="project-link" href="https://github.com/krishnakarthik2006/autonomous-recovery-optimization-system.git" target="_blank" rel="noopener">View GitHub <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </section>
@@ -83,18 +95,19 @@
       <div class="section-heading"><p class="kicker">Tools I reach for</p><h2>Tools I have used.</h2></div>
       <div class="skills-grid">
         <div class="skill-group"><h3>Languages</h3><p>Java, Python, C++, JavaScript</p></div>
-        <div class="skill-group"><h3>Frameworks &amp; tools</h3><p>React.js, Node.js, FastAPI, Flask, Socket.IO, Streamlit, Git, GitHub</p></div>
+        <div class="skill-group"><h3>Frameworks &amp; tools</h3><p>React.js, Node.js, FastAPI, Flask, Socket.IO, Streamlit, Docker, Git, GitHub</p></div>
         <div class="skill-group"><h3>Databases</h3><p>MongoDB, MySQL, ChromaDB</p></div>
         <div class="skill-group"><h3>AI / ML</h3><p>Scikit-learn, PyTorch, Hugging Face Transformers, Ollama, RAG</p></div>
-        <div class="skill-group"><h3>Core concepts</h3><p>Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems</p></div>
-        <div class="skill-group"><h3>Achievement</h3><p>Solved 150+ DSA problems across LeetCode and HackerRank</p></div>
+        <div class="skill-group"><h3>Data &amp; visualization</h3><p>Pandas, NumPy, Plotly, Matplotlib, Seaborn</p></div>
+        <div class="skill-group"><h3>Core concepts</h3><p>Data Structures &amp; Algorithms, OOP, DBMS, REST APIs</p></div>
+        <div class="skill-group"><h3>Achievement</h3><p>Solved 200+ coding problems across <a href="https://leetcode.com/u/krishnakarthikpidugu/" target="_blank" rel="noopener">LeetCode</a> and <a href="https://www.hackerrank.com/profile/krishnakarthik04" target="_blank" rel="noopener">HackerRank</a></p></div>
       </div>
     </section>
     <section class="section background-section" id="education">
       <div class="section-heading"><p class="kicker">Background</p><h2>What I am learning along the way.</h2></div>
       <div class="timeline">
         <article class="timeline-item"><p class="timeline-date">2024 — 2028</p><div><h3>B.Tech, Computer Science and Engineering</h3><p>Anil Neerukonda Institute of Technology and Sciences, Visakhapatnam</p><p class="muted">CGPA: 8.60/10 · Expected graduation: May 2028 · Coursework: Operating Systems, Computer Networks, DSA, OOP, DBMS</p></div></article>
-        <article class="timeline-item"><p class="timeline-date">Certifications</p><div><h3>Professional certifications</h3><p class="muted">Google Data Analytics · Google Data Analytics with Python · Full Stack GenAI &amp; Agentic AI with Python · Data Analytics Job Simulation — Deloitte Australia</p></div></article>
+        <article class="timeline-item"><p class="timeline-date">Aug — Dec 2026</p><div><h3>Professional certifications</h3><p class="muted">Data Analytics Job Simulation — Deloitte · Full Stack GenAI &amp; Agentic AI with Python · Google Data Analytics · Google Data Analytics with Python</p></div></article>
       </div>
     </section>
     <section class="contact" id="contact">
@@ -104,7 +117,7 @@
       <div class="contact-links"><a href="tel:+919014224952">+91 90142 24952</a><a href="https://github.com/krishnakarthik2006" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/krishna-karthik-pidugu" target="_blank" rel="noopener">LinkedIn</a><a href="https://hackerrank.com/profile/krishnakarthik04" target="_blank" rel="noopener">HackerRank</a></div>
     </section>
   </main>
-  <footer class="site-footer"><p>© 2026 Krishna Karthik Pidugu</p><p>Built by Krishna Karthik Pidugu</p></footer>
+  <footer class="site-footer"><p id="copyright">© 2026 Krishna Karthik Pidugu</p><p>Built by Krishna Karthik Pidugu</p></footer>
   <script src="js/script.js"></script>
 </body>
 </html>

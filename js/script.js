@@ -16,6 +16,20 @@ if (nav && menuButton) {
   });
 
   navLinks.forEach((link) => link.addEventListener("click", closeMenu));
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!nav.classList.contains("open")) return;
+    if (!nav.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
+  });
+}
+
+const copyright = document.querySelector("#copyright");
+if (copyright) {
+  copyright.textContent = `© ${new Date().getFullYear()} Krishna Karthik Pidugu`;
 }
 
 const sections = [...document.querySelectorAll("main section[id]")];
